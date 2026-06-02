@@ -1,0 +1,15 @@
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\bin\Debug\net8.0\Ejercicio-7.exe
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\bin\Debug\net8.0\Ejercicio-7.deps.json
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\bin\Debug\net8.0\Ejercicio-7.runtimeconfig.json
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\bin\Debug\net8.0\Ejercicio-7.dll
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\bin\Debug\net8.0\Ejercicio-7.pdb
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.AssemblyInfoInputs.cache
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.AssemblyInfo.cs
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.csproj.CoreCompileInputs.cache
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.sourcelink.json
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.dll
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\refint\Ejercicio-7.dll
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.pdb
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\Ejercicio-7.genruntimeconfig.cache
+C:\Users\HardByte Soluciones\Desktop\Taller de Diseño de Sofware 2_2026\Trabajo_Practico2026\TP3-TallerdeDesarrollodeSoftware2-2026\Ejercicio-7\obj\Debug\net8.0\ref\Ejercicio-7.dll
